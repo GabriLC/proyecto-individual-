@@ -10,11 +10,11 @@ class ConnectionPool:
     def initialize(cls):
         if cls._config is None:
             cls._config = dict(
-                host=os.getenv("DB_HOST", "localhost"),
-                port=int(os.getenv("DB_PORT", "3306")),
-                user=os.getenv("DB_USER", "root"),
-                passwd=os.getenv("DB_PASSWORD", ""),
-                db=os.getenv("DB_NAME", "local_reservas_db"),
+                host=os.getenv("MYSQL_HOST", "localhost"),
+                port=int(os.getenv("MYSQL_PORT", "3306")),
+                user=os.getenv("MYSQL_USER", "root"),
+                passwd=os.getenv("MYSQL_PASSWORD", ""),
+                db=os.getenv("MYSQL_DB", "local_reservas_db"),
                 charset="utf8mb4",
                 autocommit=False,
             )
